@@ -7,6 +7,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 ## Graphic Design: Branding & Logo Design
 
 - **[LogoGen](https://www.toolify.ai/tool/logogen?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=ai-is-turning-everyone-into-a-designer-the-democratization-of-creativity)**: AI logo generator that leverages proprietary, Stable Diffusion, and Flux models to create custom logos in seconds.
+- **[Mew Design](https://mew.design/ai-design-generators)**: AI graphic design agent for generating and iteratively editing posters, flyers, brochures, logos, and marketing visuals through conversation.
 
 ## Graphic Design: Illustration & Art Design
 

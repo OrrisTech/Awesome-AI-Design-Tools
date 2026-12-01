@@ -1,5 +1,6 @@
 # Awesome-AI-Design-Tools
 
+- [Ideoy](https://ideoy.ai) - Remake this week's meme videos with one selfie (AI image-to-video, freemium, adults only).
 A collection of the best AI design tools to enhance your creativity, productivity, and business management.
 
 > **Featured: [Figviz](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools)** — free AI diagram generator for STEM. Describe a concept and get a labeled, print-ready science diagram in seconds.

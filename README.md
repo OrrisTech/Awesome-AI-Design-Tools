@@ -29,6 +29,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 - **[Pixcap](https://www.toolify.ai/tool/pixcap-3d-illustration-pack?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=revolutionizing-architecture-with-generative-ai-design)**: Pixcap is an innovative graphic design tool that uses 3D and AI to generate endless design options.
 - **[Pixelicious](https://www.toolify.ai/tool/pixelicious?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=exploring-the-2d-art-of-sophia-du)**: Convert images into retro-style pixel art masterpieces with Pixelicious.
 - **[OpenDream](https://www.toolify.ai/tool/open-dream?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=transforming-ideas-into-breakthrough-products-with-ai-prototyping)**: Create stunning AI-generated artwork in seconds with OpenDream and unleash your creativity.
+- **[Seedance AI Video Generator](https://www.seeddance.io/)**: Browser-based AI video and image generator; turns text or images into short video clips with Seedance 2.5/2.0, Kling, Veo and Wan models, plus an AI image generator.
 
 ## Industrial Design: Product Appearance Design
 

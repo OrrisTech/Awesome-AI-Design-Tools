@@ -53,6 +53,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 ## Other Design Areas: Game Design
 
 - **[Pic2Game AI](https://www.toolify.ai/tool/pic2game?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=exploring-the-2d-art-of-sophia-du)**: Transform pictures into game-like visuals
+- **[Animate4Me](https://animate4me.com/)**: Turn a text prompt or an image into a ready Spine 4.2 2D animation (skeleton, atlas and texture) for game symbols, objects and characters
 
 ## Other Design Areas: Miscellaneous Graphic Design
 

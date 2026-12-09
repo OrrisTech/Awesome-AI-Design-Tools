@@ -56,6 +56,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 
 ## Other Design Areas: Miscellaneous Graphic Design
 
+- **[CutReady](https://cutready.site/)**: Make printable stencils and cutting files from photos or logos. Free local processing offers layered SVG and true-arc R12 DXF, with optional paid Google Nano Banana 3 image cleanup.
 - **[ClearCrowds](https://www.clearcrowds.com)**: AI photo cleanup tool for removing crowds, objects, clutter, glare, text, shadows, and distracting background elements from images.
 - **[BidPacer](https://bidpacer.ai/?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=openai-s-1m-coding-challenge)**: AI tool for creating custom freelance job proposals.
 - **[ZeeInvoices](https://zeeinvoices.com/?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=openai-s-1m-coding-challenge)**: Free AI-powered personalized invoices for businesses.

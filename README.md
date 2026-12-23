@@ -151,6 +151,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 - **[AI MC Texture](https://www.toolify.ai/tool/pixel-gpt?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=exploring-the-2d-art-of-sophia-du)**: Generate Minecraft textures from text input.
 - **[88stacks](https://www.toolify.ai/tool/88stacks?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=emerging-ai-driven-ui-design-trends-for-2024)**: 88stacks is an AI image generator for creating various AI-generated images.
 - **[Orkas](https://orkas.ai/agents/image-studio/?source=gh_orrisdesign)**: ImageStudio creates and edits visual assets inside Orkas, an open-source, local-first desktop AI workforce coordinated by a Commander.
+- **[MartLLM](https://martllm.com/docs/mcp)**: API and MCP server for designers and agents: reads a product or store page into structured JSON (name, price, description, up to 12 images) for brand kits, then generates packshots, edits and ad video with 340+ image, video and speech models. Paid, prepaid from $5, no free tier; each call is quoted with a cost ceiling.
 
 ## UI/UX Design: Mobile App Design
 

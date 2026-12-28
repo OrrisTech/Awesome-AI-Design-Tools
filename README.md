@@ -10,6 +10,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 
 ## Graphic Design: Illustration & Art Design
 
+- **[StickerSheetAI](https://stickersheetai.com/)**: Browser-based printable die-cut and kiss-cut sticker sheet studio with US Letter and A4 sizing, adjustable cut margins, and 300 DPI PNG, PDF, and SVG cutline exports.
 - **[Figviz](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools)**: Free AI diagram generator for STEM teachers and students; turns a text description into a labeled, print-ready science diagram.
 - **[Raphael](https://raphael.app)**: AI creative workspace for image, video, and design production in one place.
 - **[SciSummary](https://scisummary.com/?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=openai-s-1m-coding-challenge)**: AI tool for fast summarization of scientific articles.

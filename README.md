@@ -10,6 +10,7 @@ A collection of the best AI design tools to enhance your creativity, productivit
 
 ## Graphic Design: Illustration & Art Design
 
+- **[Unlimited AI Image](https://unlimitedaiimage.com/)**: Browser-based AI image generator with no sign-up required to start, built for high-volume creative batches, posters, and aspect ratios.
 - **[Figviz](https://figviz.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-design-tools)**: Free AI diagram generator for STEM teachers and students; turns a text description into a labeled, print-ready science diagram.
 - **[Raphael](https://raphael.app)**: AI creative workspace for image, video, and design production in one place.
 - **[SciSummary](https://scisummary.com/?utm_source=awesome-ai-design-tools&utm_medium=referral&utm_campaign=openai-s-1m-coding-challenge)**: AI tool for fast summarization of scientific articles.
